@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attractive Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:#e5e7eb;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(90deg,#6366f1,#22d3ee);
+      padding:1rem 2rem;
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    nav h2{color:#fff;}
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:1.5rem;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    nav a:hover{color:#0f172a;}
+
+    section{
+      padding:4rem 1.5rem;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    /* HOME */
+    #home{
+      min-height:90vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#0ea5e9,#6366f1);
+      border-radius:0 0 60px 60px;
+    }
+
+    #home img{
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      border:5px solid #fff;
+      margin-bottom:1rem;
+    }
+
+    #home h1{
+      font-size:2.6rem;
+      color:#fff;
+    }
+
+    #home p{
+      max-width:600px;
+      margin-top:1rem;
+      color:#f8fafc;
+    }
+
+    /* ABOUT */
+    #about{
+      display:flex;
+      gap:2rem;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    #about img{
+      width:280px;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    /* SKILLS */
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:1.2rem;
+    }
+
+    .skill{
+      background:linear-gradient(135deg,#22d3ee,#6366f1);
+      padding:1.2rem;
+      border-radius:16px;
+      text-align:center;
+      color:#0f172a;
+      font-weight:700;
+    }
+
+    /* PROJECTS */
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:1.5rem;
+    }
+
+    .project{
+      background:#020617;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .project img{
+      width:100%;
+      height:160px;
+      object-fit:cover;
+    }
+
+    .project div{
+      padding:1rem;
+    }
+
+    /* CONTACT */
+    form{
+      max-width:500px;
+    }
+
+    input,textarea{
+      width:100%;
+      padding:0.8rem;
+      margin-bottom:0.8rem;
+      border-radius:8px;
+      border:none;
+    }
+
+    button{
+      background:linear-gradient(90deg,#22d3ee,#6366f1);
+      border:none;
+      padding:0.8rem 2rem;
+      border-radius:30px;
+      color:#0f172a;
+      font-weight:700;
+      cursor:pointer;
+    }
+
+    footer{
+      text-align:center;
+      padding:1.5rem;
+      background:#020617;
+      margin-top:2rem;
+    }
+
+    @media(max-width:768px){
+      #about{flex-direction:column;text-align:center;}
+      nav ul{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2>MyPortfolio</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home">
+  <img src="https://avatars.githubusercontent.com/u/239016265?s=400&u=4c1a6a2f5ec9cae533cd3d6917bd5c793125b230&v=4" alt="profile">
+  <h1>Hi, I'm Rahul</h1>
+  <p>Computer Science & Engineering student | Web Developer | Creative Thinker</p>
+</section>
+
+<section id="about">
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="coding">
+  <div>
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science Engineering student passionate about designing modern, responsive websites using HTML, CSS, and JavaScript. This mini project demonstrates complete syllabus coverage.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">HTML5</div>
+    <div class="skill">CSS3</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Responsive Design</div>
+    <div class="skill">Git & GitHub</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="project">
+      <div>
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive portfolio using HTML, CSS & JS.</p>
+      </div>
+    </div>
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f" alt="project">
+      <div>
+        <h3>JavaScript Mini App</h3>
+        <p>Interactive app showcasing DOM manipulation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form onsubmit="return sendMsg()">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="msg" rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Rahul | Mini Project Portfolio</p>
+</footer>
+
+<script>
+  function sendMsg(){
+    alert('Thank you! Your message has been sent.');
+    return false;
+  }
+</script>
+
+</body>
+</html>
